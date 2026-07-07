@@ -1,0 +1,18 @@
+{
+  "name": "محول النصوص إلى PDF",
+  "short_name": "نص إلى PDF",
+  "description": "تطبيق متكامل وسهل الاستخدام لتحويل النصوص المكتوبة إلى ملفات PDF احترافية مع دعم كامل للغة العربية والإنجليزية والعمل دون اتصال بالإنترنت.",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f8fafc",
+  "theme_color": "#2563eb",
+  "icons": [
+    {
+      "src": "/icon.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    }
+  ]
+}

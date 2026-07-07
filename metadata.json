@@ -1,0 +1,6 @@
+{
+  "name": "محول النصوص إلى PDF",
+  "description": "تطبيق محول النصوص إلى PDF متكامل يدعم اللغتين العربية والإنجليزية، قابل للتثبيت على الهاتف ويعمل بكفاءة دون اتصال بالإنترنت.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
